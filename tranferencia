@@ -1,0 +1,33 @@
+import java.util.Scanner;
+import java.util.Random;
+
+public class Aula03 {
+    public static void main (String[]args){
+    Scanner scanner = new Scanner(System.in);
+    Random random = new Random();
+
+        System.out.println("Digite o valor da transfeência R$ ");
+        double valor = scanner.nextDouble();
+
+        //Gerar uma chave de segurança simulada (6 digitos aleatórios)
+        int chaveSeguranca = 100000 + random.nextInt(90000);
+        System.out.println("Chave de segurança gerada: " + chaveSeguranca);
+        
+        //Solicitar ao usuário digitar a chave de segurança
+        System.out.println("Digite a chave de segurança para realizar a transferência: ");
+        int chaveDigitada = scanner.nextInt();
+
+        //Fazer a verificação da chave de segurança
+        if (chaveSeguranca == chaveDigitada){
+            System.out.println("Chave autenticada com sucesso! ");
+        
+        } else {
+        System.out.println("Erro");
+        }
+        
+        
+        
+        scanner.close();
+    }
+
+}
